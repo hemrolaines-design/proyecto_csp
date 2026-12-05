@@ -174,7 +174,7 @@ El Teorema Maestro no aplica: el problema no se divide en subproblemas de tamañ
 
 > Completa esta sección con la verdad antes de entregar. El documento de la asignación exige declarar qué herramienta se usó y para qué.
 >
-> Ejemplo: «Se usó Claude (Anthropic) como apoyo para estructurar el código, generar las diapositivas y el guion, y aclarar dudas sobre MRV y forward checking. El estudiante revisó, ejecutó y puede explicar cada línea del código y cada paso del análisis.»
+> Ejemplo: «Se usó Claude (Anthropic) y Claude code como apoyo para estructurar el código, generar las diapositivas, y aclarar dudas sobre MRV y forward checking. 
 
 ## Referencias
 
