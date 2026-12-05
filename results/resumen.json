@@ -1,0 +1,111 @@
+{
+  "A": [
+    {
+      "k_vacias": 40,
+      "original_tiempo_s": 0.002385659999890777,
+      "original_desv_s": 0.00048550747703420715,
+      "original_nodos": 40,
+      "original_mem_KiB": 4.25,
+      "mejorado_tiempo_s": 0.002386179999848537,
+      "mejorado_desv_s": 0.0017562502137132485,
+      "mejorado_nodos": 40,
+      "mejorado_mem_KiB": 169.578125
+    },
+    {
+      "k_vacias": 70,
+      "original_tiempo_s": 0.0023069599999871572,
+      "original_desv_s": 0.0010402896166790854,
+      "original_nodos": 79,
+      "original_mem_KiB": 5.46875,
+      "mejorado_tiempo_s": 0.0008802199996353011,
+      "mejorado_desv_s": 6.130648900339492e-05,
+      "mejorado_nodos": 70,
+      "mejorado_mem_KiB": 294.796875
+    },
+    {
+      "k_vacias": 100,
+      "original_tiempo_s": 0.0024278799999592595,
+      "original_desv_s": 0.00034375069711272267,
+      "original_nodos": 227,
+      "original_mem_KiB": 6.65625,
+      "mejorado_tiempo_s": 0.0010773599997264682,
+      "mejorado_desv_s": 7.057026563446143e-05,
+      "mejorado_nodos": 100,
+      "mejorado_mem_KiB": 421.828125
+    },
+    {
+      "k_vacias": 115,
+      "original_tiempo_s": 0.023011119999864604,
+      "original_desv_s": 0.0012154965658223017,
+      "original_nodos": 2310,
+      "original_mem_KiB": 7.3125,
+      "mejorado_tiempo_s": 0.0012875399999757065,
+      "mejorado_desv_s": 9.651415657110769e-05,
+      "mejorado_nodos": 115,
+      "mejorado_mem_KiB": 485.875
+    },
+    {
+      "k_vacias": 130,
+      "original_tiempo_s": 0.6093616599999223,
+      "original_desv_s": 0.026625487629042814,
+      "original_nodos": 71774,
+      "original_mem_KiB": 7.9375,
+      "mejorado_tiempo_s": 0.0012552999996842118,
+      "mejorado_desv_s": 0.0002354325125975098,
+      "mejorado_nodos": 136,
+      "mejorado_mem_KiB": 551.078125
+    }
+  ],
+  "B": [
+    {
+      "caso": "16x16 k=160 semilla 0",
+      "original_nodos": 3000000,
+      "original_estado": "tope",
+      "original_tiempo_s": 26.860583199999382,
+      "mejorado_nodos": 18972,
+      "mejorado_estado": "resuelto",
+      "mejorado_tiempo_s": 0.09901920000083919
+    },
+    {
+      "caso": "16x16 k=160 semilla 1",
+      "original_nodos": 3000000,
+      "original_estado": "tope",
+      "original_tiempo_s": 45.11011210000015,
+      "mejorado_nodos": 7422,
+      "mejorado_estado": "resuelto",
+      "mejorado_tiempo_s": 0.10438210000029358
+    },
+    {
+      "caso": "16x16 k=160 semilla 2",
+      "original_nodos": 3000000,
+      "original_estado": "tope",
+      "original_tiempo_s": 46.39606730000014,
+      "mejorado_nodos": 3000000,
+      "mejorado_estado": "tope",
+      "mejorado_tiempo_s": 23.423737699999947
+    },
+    {
+      "caso": "16x16 k=160 semilla 3",
+      "original_nodos": 3000000,
+      "original_estado": "tope",
+      "original_tiempo_s": 27.943441200000052,
+      "mejorado_nodos": 11486,
+      "mejorado_estado": "resuelto",
+      "mejorado_tiempo_s": 0.05929550000018935
+    },
+    {
+      "caso": "9x9 Arto Inkala",
+      "original_nodos": 49558,
+      "original_estado": "resuelto",
+      "original_tiempo_s": 0.1839325999999346,
+      "mejorado_nodos": 10101,
+      "mejorado_estado": "resuelto",
+      "mejorado_tiempo_s": 0.027614900000116904
+    }
+  ],
+  "ajustes": {
+    "exp_original_A": 9.988726698340985e-05,
+    "exp_original_b": 0.05199863676392798,
+    "lineal_mejorado_c": 1.235506058760779e-05
+  }
+}
